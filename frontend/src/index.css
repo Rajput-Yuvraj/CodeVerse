@@ -1,0 +1,245 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  --cv-ink-black: #0d1b2a;
+  --cv-prussian-blue: #1b263b;
+  --cv-dusk-blue: #415a77;
+  --cv-dusty-denim: #778da9;
+  --cv-alabaster: #e0e1dd;
+  --cv-shadow: 0 18px 45px rgba(13, 27, 42, 0.18);
+  --cv-radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--cv-prussian-blue);
+  background:
+    radial-gradient(circle at 10% 8%, rgba(119, 141, 169, 0.28), transparent 26%),
+    radial-gradient(circle at 94% 12%, rgba(65, 90, 119, 0.3), transparent 32%),
+    linear-gradient(170deg, var(--cv-ink-black) 0%, var(--cv-prussian-blue) 56%, #273750 100%);
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+a {
+  color: var(--cv-dusk-blue);
+}
+
+code {
+  font-family: 'Fira Code', Consolas, Monaco, 'Courier New', monospace;
+}
+
+.cv-card {
+  background: rgba(224, 225, 221, 0.98);
+  border: 1px solid rgba(65, 90, 119, 0.22);
+  border-radius: var(--cv-radius);
+  box-shadow: var(--cv-shadow);
+}
+
+.cv-card-header {
+  padding: 1.1rem 1.1rem 0.25rem;
+}
+
+.cv-card-title {
+  margin: 0;
+  color: var(--cv-prussian-blue);
+  font-size: 1.25rem;
+}
+
+.cv-card-content {
+  padding: 0.75rem 1.1rem 1.1rem;
+}
+
+.cv-input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid rgba(65, 90, 119, 0.35);
+  background: #f6f7f4;
+  color: var(--cv-ink-black);
+  font-size: 0.96rem;
+  padding: 0.62rem 0.82rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cv-input:focus {
+  border-color: var(--cv-dusk-blue);
+  box-shadow: 0 0 0 3px rgba(65, 90, 119, 0.22);
+}
+
+.cv-input::placeholder {
+  color: #607186;
+}
+
+.cv-btn {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.cv-btn:hover {
+  transform: translateY(-1px);
+}
+
+.cv-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.cv-btn-sm {
+  padding: 0.45rem 0.75rem;
+  font-size: 0.82rem;
+}
+
+.cv-btn-md {
+  padding: 0.58rem 0.95rem;
+  font-size: 0.9rem;
+}
+
+.cv-btn-lg {
+  padding: 0.72rem 1.05rem;
+  font-size: 0.98rem;
+}
+
+.cv-btn-icon {
+  width: 2.15rem;
+  height: 2.15rem;
+  padding: 0;
+}
+
+.cv-btn-default {
+  background: var(--cv-prussian-blue);
+  color: var(--cv-alabaster);
+  box-shadow: 0 8px 20px rgba(27, 38, 59, 0.3);
+}
+
+.cv-btn-default:hover {
+  background: #111b2b;
+}
+
+.cv-btn-secondary {
+  background: var(--cv-dusk-blue);
+  color: var(--cv-alabaster);
+}
+
+.cv-btn-secondary:hover {
+  background: #324c68;
+}
+
+.cv-btn-ghost {
+  background: rgba(224, 225, 221, 0.16);
+  border-color: rgba(224, 225, 221, 0.35);
+  color: var(--cv-alabaster);
+}
+
+.cv-btn-ghost:hover {
+  background: rgba(224, 225, 221, 0.26);
+}
+
+.cv-btn-destructive {
+  background: #7e1f1f;
+  color: #f5e5e5;
+}
+
+.cv-btn-destructive:hover {
+  background: #611515;
+}
+
+/* Bootstrap skinning to spread the new look across existing pages quickly. */
+.btn-primary {
+  background: var(--cv-prussian-blue);
+  border-color: var(--cv-prussian-blue);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: #111b2b;
+  border-color: #111b2b;
+}
+
+.btn-success {
+  background: var(--cv-dusk-blue);
+  border-color: var(--cv-dusk-blue);
+}
+
+.btn-success:hover,
+.btn-success:focus {
+  background: #324c68;
+  border-color: #324c68;
+}
+
+.form-control {
+  border-radius: 10px;
+  border-color: rgba(65, 90, 119, 0.35);
+}
+
+.form-control:focus {
+  border-color: var(--cv-dusk-blue);
+  box-shadow: 0 0 0 0.2rem rgba(65, 90, 119, 0.18);
+}
+
+/* Global Custom Scrollbars for Windows (Neo-Cyberpunk theme) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #475569;
+}
+
+/* Utility overrides */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Settings panel animation */
+@keyframes settingsFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
