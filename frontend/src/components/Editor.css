@@ -1,0 +1,74 @@
+/* Remote cursor styling */
+.remote-cursor {
+  position: absolute;
+  width: 2px;
+  height: 1.2em;
+  border-left: 2px solid;
+  z-index: 100;
+  pointer-events: none;
+  animation: cursor-blink 1s infinite;
+}
+
+@keyframes cursor-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0.3;
+  }
+}
+
+.cursor-label {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  padding: 2px 6px;
+  border-radius: 3px;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+  z-index: 101;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Make cursor more visible on dark theme */
+.CodeMirror-cursor {
+  border-left: 2px solid #22d3ee !important;
+}
+
+/* Base CodeMirror Neo-Cyberpunk Overrides */
+.CodeMirror {
+  background-color: transparent !important;
+  color: #e2e8f0 !important;
+  font-family: 'Fira Code', Consolas, monospace !important;
+  font-size: 14px;
+}
+
+.CodeMirror-gutters {
+  background-color: transparent !important;
+  border-right: 1px solid #1e293b !important;
+}
+
+.CodeMirror-linenumber {
+  color: #475569 !important;
+}
+
+.CodeMirror-selected {
+  background: rgba(34, 211, 238, 0.2) !important;
+}
+
+.CodeMirror-line::selection, .CodeMirror-line > span::selection, .CodeMirror-line > span > span::selection {
+  background: rgba(34, 211, 238, 0.2);
+}
+
+.CodeMirror-line::-moz-selection, .CodeMirror-line > span::-moz-selection, .CodeMirror-line > span > span::-moz-selection {
+  background: rgba(34, 211, 238, 0.2);
+}
+
+/* AI Chat Button */
+.ai-chat-button {
+  display: none !important; /* Managed by Right Sidebar in EditorPage now */
+}
